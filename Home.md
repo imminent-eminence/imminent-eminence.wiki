@@ -1,4 +1,4 @@
-## Gift economies in the development of open source software: Anthropological reflections.
+## Paper: Gift economies in the development of open source software: Anthropological reflections.
 
 ### Summary
 
