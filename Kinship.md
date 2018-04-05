@@ -19,3 +19,8 @@ How is a person born into a society? (What is the Genesis event?)
    * Good for foundational concepts, also minimal and dated
  * Developing an algorithm for Kinship - http://era.anthropology.ac.uk/Kinship/kinConcepts.html
  * Open source Software for generating kinship maps based on KAES - https://software.sil.org/silkin/
+ * Ottenheimer, Harriet and Martin (my anthropology professors! ha!). 2006. The Cultural Analysis of Kinship
+   * https://books.google.com/books/about/The_Cultural_Analysis_of_Kinship.html?id=S0BJI380v7cC
+ * Ottenheimer, Martin & Feinburg, Richard. 2001. The Cultural Analysis of Kinship: The Legacy of David M. Schneider 
+   * https://books.google.com/books/about/The_Cultural_Analysis_of_Kinship.html?id=S0BJI380v7cC
+   * Establishes that kinship is not dependent on Biology therefore it is appropriate to consider it as a model for non-biologically generated social structures.
