@@ -21,7 +21,7 @@ He proposes that:
 
 ### Abstract
 
-Building on Eric Raymond's work this article discusses the motivation and rewards that lead some software engineers to participate in the open source movement. It is suggested that software engineers in the open source movement may have subgroupings which parallel kinship groups such as lineages. Within such groups gift giving is not necessarily or directly reciprocated, instead members work according to the `axiom of kinship amity' -- direct economic calculation is not appropriate within the group. What Bourdieu calls `symbolic capital' can be used to understand how people work in order to enhance the reputation (of themselves and their group).
+Building on Eric Raymond's work this article discusses the motivation and rewards that lead some software engineers to participate in the open source movement. It is suggested that software engineers in the open source movement may have subgroupings which parallel kinship groups such as lineages. Within such groups gift giving is not necessarily or directly reciprocated, instead members work according to the "axiom of kinship amity" -- direct economic calculation is not appropriate within the group. What Bourdieu calls "symbolic capital" can be used to understand how people work in order to enhance the reputation (of themselves and their group).
 
 
 
