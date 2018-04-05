@@ -14,8 +14,8 @@ How is a person born into a society? (What is the Genesis event?)
 
 ## Further Reading
  * Levi-Strauss, C. 1969. _The Elementary Structures of Kinship_
-  * Historically interesting but needs to be framed within modern approaches
+   * Historically interesting but needs to be framed within modern approaches
  * Schwimmer, Brian 1995 (revised January 2001) Kinship and Social Organization. An Interactive Tutorial https://www.umanitoba.ca/faculties/arts/anthropology/tutor/kinmenu.html
-  * Good for foundational concepts, also minimal and dated
+   * Good for foundational concepts, also minimal and dated
  * Developing an algorithm for Kinship - http://era.anthropology.ac.uk/Kinship/kinConcepts.html
  * Open source Software for generating kinship maps based on KAES - https://software.sil.org/silkin/
