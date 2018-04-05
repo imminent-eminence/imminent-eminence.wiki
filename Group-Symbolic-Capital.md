@@ -10,6 +10,6 @@ Potential Rabbit Hole - When Company X invests in helping non/low-status members
  
 Another Potential Rabbit Hole - Symbolic capital cost-benefit analysis of hiring for prestige -- how can the risk/loss be mitigated? Is mentorship/knowledge share increase sufficient? At what stage is hiring for prestige most beneficial? When is hiring for prestige actually a losing strategy?
  
-Organizational Anthropology
+## Organizational Anthropology
  * Geert Hofstede (IBM) - https://books.google.com/books/about/Cultures_and_Organizations.html?id=IUyQPwAACAAJ&hl=en
  * Companion to Organizational Anthropology (ridiculously expensive!!) - https://www.amazon.com/Companion-Organizational-Anthropology-Blackwell-Companions/dp/1405199822
