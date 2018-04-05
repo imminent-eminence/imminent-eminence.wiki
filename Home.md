@@ -8,7 +8,7 @@ He proposes that:
 
  1. Gift giving is the moral basis for society because it creates relationships through obligation (Mauss).
  1. Gifts are not independent of the giver. Some element of the giver is retained as part of the context of the gift.
- 1. Repayment is not immediate nor direct, thus the transaction is not directly economic, rather it is social (Social Capital - Bordieau). These social capital "transactions" occur and hold value over long periods of time. 
+ 1. Repayment is not immediate nor direct, thus the transaction is not directly economic, rather it is social (Symbolic Capital - Bordieu). These social capital "transactions" occur and hold value over long periods of time. 
  1. Long term obligation-relationships build a bond of trust over time.
  1. Kinship amity is driven by symbolic capital, not traditional capital
  1. Open source communities are predominantly driven by social capital and more indirect traditional capital (eg, charity/donations)
