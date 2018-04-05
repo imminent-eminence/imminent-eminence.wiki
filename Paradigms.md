@@ -1,4 +1,4 @@
-## Gift economies in the development of open source software: Anthropological reflections
+## Open Source Communities as Amity Kinship Structures
 
 ### Summary
 
