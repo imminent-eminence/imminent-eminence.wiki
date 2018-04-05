@@ -11,7 +11,7 @@ He proposes that:
  1. Repayment is not immediate nor direct, thus the transaction is not directly economic, rather it is social (Symbolic Capital - Bordieu). These social capital "transactions" occur and hold value over long periods of time. 
  1. Long term obligation-relationships build a bond of trust over time.
  1. Kinship amity is driven by symbolic capital, not traditional capital
- 1. Open source communities are predominantly driven by social capital and more indirect traditional capital (eg, charity/donations)
+ 1. Open source communities are predominantly driven by symbolic capital. Traditional capital accumulation is indirect (eg, charity/donations -- technically symbolic capital)
  1. Because both open source communities and kinship amity are driven by the same thing, open source communities should be evaluated using a kinship model.
 
 ### Details
