@@ -1,6 +1,6 @@
 ## Status
 
- * How did eminent members gain sufficient social capital to achieve high social status?
+ * How did prestigious members gain sufficient social capital to achieve high social status?
  * Why does the community trust them?
 
 ## Further Reading
