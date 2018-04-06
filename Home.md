@@ -1,6 +1,6 @@
-# The Axiom of Eminence - Predicting contributor influence in Open Source Communities through Kinship Amity
+# The Axiom of Eminence - Predicting Kinship Amity in Open source Communities
 
-## Paper: Gift economies in the development of open source software: Anthropological reflections.
+## Gift economies in the development of open source software: Anthropological reflections.
 
 Zeitlin proposes that kinship amity is the foundation for open source communities and calls for kinship-oriented ethnographies on these communities to determine if this is accurate.
 
