@@ -1,6 +1,6 @@
-## Paper: Gift economies in the development of open source software: Anthropological reflections.
+## The Axiom of Eminence - Accumulation of Symbolic Capital in Open Source Communities
 
-### Summary
+### Paper: Gift economies in the development of open source software: Anthropological reflections.
 
 Zeitlin proposes that kinship amity is the foundation for open source communities and calls for kinship-oriented ethnographies on these communities to determine if this is accurate.
 
