@@ -1,4 +1,4 @@
-# The Axiom of Eminence - Predicting Kinship Amity in Open source Communities
+# The Axiom of Eminence - Predicting the Flow of Kinship Amity in Open source Communities
 
 ## Gift economies in the development of open source software: Anthropological reflections.
 
