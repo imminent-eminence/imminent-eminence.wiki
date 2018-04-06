@@ -1,4 +1,4 @@
-# The Axiom of Eminence - Accumulating Symbolic Capital in Open Source Communities
+# The Axiom of Eminence - Kinship Amity in Open Source Communities
 
 ## Paper: Gift economies in the development of open source software: Anthropological reflections.
 
