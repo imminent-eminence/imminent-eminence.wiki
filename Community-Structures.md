@@ -28,5 +28,4 @@ Can we use a Kinship modelling tool to generate structures of these communities?
  * Some Simple Economics of Open Source - https://onlinelibrary.wiley.com/doi/abs/10.1111/1467-6451.00174
  * Neither Market nor Hierarchy nor Network: The Emergence of Bazaar Governance - http://journals.sagepub.com/doi/abs/10.1177/0170840606067250
  * A framework for creating hybrid‐open source software communities - https://onlinelibrary.wiley.com/doi/full/10.1046/j.1365-2575.2002.00116.x
- * Functional Roles and Career Paths in Wikipedia - https://dl.acm.org/citation.cfm?id=2675257
- * 
+ * Functional Roles and Career Paths in Wikipedia - http://faculty.poly.edu/~onov/Arazy_et_al_CSCW_2015
