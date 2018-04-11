@@ -1,3 +1,19 @@
+## Purpose
+
+To understand how eminence is attained in a community, we must understand the structure of the community itself. Some communities by their nature limit access to leadership, so eminence strategies will be different than communities that are egalitarian.
+
+## Types of Communities
+
+Based on research, identify "types" of communities by power hierarchy and governance model. Identify parameters that would indicate if a community fits into one of these buckets.
+
+## Community Profile Questionnaire
+
+Instead of trying to identify automatically (maybe down the road), create a series of human-answerable questions. This could include pointers to data sources where automated analysis leads to the answer. This will evolve.
+
+## Kinship Modelling
+
+Can we use a Kinship modelling tool to generate structures of these communities?
+
 ## Further Reading
 
  * Differentiating Organizational Boundaries - https://www.emeraldinsight.com/doi/abs/10.1108/S0733-558X(2009)0000026009
