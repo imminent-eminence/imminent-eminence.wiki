@@ -30,3 +30,5 @@ Can we use a Kinship modelling tool to generate structures of these communities?
  * A framework for creating hybrid‐open source software communities - https://onlinelibrary.wiley.com/doi/full/10.1046/j.1365-2575.2002.00116.x
  * Functional Roles and Career Paths in Wikipedia - http://faculty.poly.edu/~onov/Arazy_et_al_CSCW_2015
  * Handbook of Collective Intelligence - https://books.google.com/books?id=iR3iCgAAQBAJ
+ * Newcomers’ Barriers. . . Is That All? An Analysis of Mentors’ and Newcomers’ Barriers in OSS Projects - 
+https://link.springer.com/article/10.1007%2Fs10606-018-9310-8
