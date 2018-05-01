@@ -61,3 +61,19 @@ that provides support to its employees with real dollar economic impact
   * true capital market functioning is best envisioned as interlocking sets of progressively expansive ropes, consisting of braided “DNA ladders” that are themselves a composite of financial, social and environmental elements,
 each building off and contributing
 to the strength of the other. 
+  * Stonyfield Farms (the fastest-growing yogurt company in the United States, <www.stony-
+field.com/>) is representative of the new type of for-profit company being launched and
+financed in traditional, mainstream markets. Stonyfield has seen real improvements to its
+financial position as a result of energy savings and waste reduction efforts.These cost
+savings help support a profit-sharing program for employees based in part upon improvements
+in environmental performance.a
+  * Rubicon Programs (Richmond, CA, a 30-year old community program,
+<www.rubiconpgms.org/>) operates high-end bakery, landscaping, and home health care
+businesses. Performance of these ventures is assessed through a sophisticated social management
+information system capable of tracking clients and employees, and it generates
+critical data regarding the social and economic development made by individuals within
+the firm. Rubicon Programs is able to report out to scores of investors with regard to its
+social and economic performance, and (more importantly) uses that data to inform both
+programmatic and managerial-level decision making.
+  
+  
