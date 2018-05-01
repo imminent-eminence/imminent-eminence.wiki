@@ -13,3 +13,51 @@ Another Potential Rabbit Hole - Symbolic capital cost-benefit analysis of hiring
 ## Organizational Anthropology
  * Geert Hofstede (IBM) - https://books.google.com/books/about/Cultures_and_Organizations.html?id=IUyQPwAACAAJ&hl=en
  * Companion to Organizational Anthropology (ridiculously expensive!!) - https://www.amazon.com/Companion-Organizational-Anthropology-Blackwell-Companions/dp/1405199822
+
+## Papers on Social Capital
+
+* The Blended Value Proposition: Integrating Social and Financial Returns - Jed Emerson http://journals.sagepub.com/doi/pdf/10.2307/41166187
+  * What is required is a unifying framework that expands the definition of
+investment and return beyond the historic one of finance and toward a new
+definition capable of holding a broader understanding of value than that most
+frequently reflected in traditionally endorsed financial operating ratios. In truth,
+the core nature of investment and return is not a trade off between social and
+financial interest but rather the pursuit of an embedded value proposition composed
+of both. 
+  * Various emerging efforts include: The Balanced Scorecard (Kaplan, 1999),1 Family of Measures (Sawhill, 1999),2 Social Return on Investment (Emerson, et al, 1996/2000),3 WebTrack/OASIS (Twersky, 2000),4
+  * The third challenge is that many of these approaches do not move to the
+next level of understanding, namely, an ability to enunciate what the underlying
+value is of the element being measured.
+  * Efforts to engage in social audits of corporate activity and “redefine” such
+givens as the basis for calculating a country’s gross national product are aimed at
+understanding the total value proposition. The Aspen Institute Roundtable has
+produced an impressive set of papers exploring just this point, and Redefining
+Progress is also working in this area. The International Network on Sustainability
+Indicators provides a global forum for the exploration of such “new metrics.”
+Even the government of Bhutan releases an annual report on that nation’s
+“Gross National Happiness” as part of a strategy for formally addressing what is
+supposedly “immeasurable.”
+  * Mark Moore has described this challenge as one
+requiring an awareness of the multiple dimensions of value as opposed to simply
+understanding value as the tradeoff between “competing measures.”5
+  * We must evolve a narrative numeracy that allows us to go beyond the spoken
+word and compliment it in other ways
+  * At the Societal Level are frameworks such as “The Dashboard” approach and community
+sustainability indicator projects.The Dashboard approach consists of frameworks that combine
+evaluation of social, economic, and environmental performance within nations or regional
+geographic areas.A sampling of these frameworks may be found at The Dashboard Collection
+(<esl.jrc.it/dc/>).They include The WEHAB Dashboard (<esl.jrc.it/dc/wehab/weh_fva.htm>),
+The Dashboard of Sustainability (<www.iisd.org/cgsdi/intro_dashboard.htm>),The Environmental
+Sustainability Index presented at the World Economic Forum
+(<esl.jrc.it/dc/esi_2002/index.htm>), and the Millennium Development Goals
+(<esl.jrc.it/dc/mdgoals/index.htm>).
+  *  International Sustainability Indicators Network (<www.sustainabilityindicators.org/>)
+  * A donor gives to a cause, receiving both psychic reward and monetary tax
+advantage. A corporation provides on-site childcare, generating employee good
+will, higher productivity levels, and profits. A social service agency provides
+needed support to those in crisis, creating cost savings for the public sector by
+virtue of its successful efforts and, at the same time, making a monthly payroll
+that provides support to its employees with real dollar economic impact
+  * true capital market functioning is best envisioned as interlocking sets of progressively expansive ropes, consisting of braided “DNA ladders” that are themselves a composite of financial, social and environmental elements,
+each building off and contributing
+to the strength of the other. 
