@@ -75,5 +75,6 @@ critical data regarding the social and economic development made by individuals 
 the firm. Rubicon Programs is able to report out to scores of investors with regard to its
 social and economic performance, and (more importantly) uses that data to inform both
 programmatic and managerial-level decision making.
-  
+* WHY SHOULD I SHARE? EXAMINING SOCIAL CAPITAL AND KNOWLEDGE CONTRIBUTION IN NETWORKS OF PRACTICE -
+ https://pdfs.semanticscholar.org/3668/fd3eacef038872aa60124737a50d4968ff79.pdf
   
