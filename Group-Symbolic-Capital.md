@@ -81,4 +81,6 @@ programmatic and managerial-level decision making.
 * Knowledge and Social Capital (Book) - https://www.sciencedirect.com/science/book/9780750672221
 * Social_Capital_Intellectual_Capital_and_the_Organizational_Advantage -
  https://www.researchgate.net/profile/Janine_Nahapiet/publication/228314367_Social_Capital_Intellectual_Capital_and_the_Organizational_Advantage/links/59a3e167458515703116f670/Social-Capital-Intellectual-Capital-and-the-Organizational-Advantage.pdf
-  
+* In good company: how social capital makes organizations work https://www.semanticscholar.org/paper/In-good-company%3A-how-social-capital-makes-work-Cohen-Prusak/f180d4f9e9d7606aed2dd161cc8388cb5a553fed
+* Social Capital theory and research (book) - https://www.taylorfrancis.com/books/e/9781351490542/chapters/10.4324%2F9781315129457-1
+* Social Capital in Virtual Learning Communities and Distributed Communities of Practice https://www.semanticscholar.org/paper/Social-Capital-in-Virtual-Learning-Communities-and-Daniel-Schwier/177cbd77e2d5a6918106ae9d3a72404bd5a5891e
