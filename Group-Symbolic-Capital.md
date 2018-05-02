@@ -85,3 +85,9 @@ programmatic and managerial-level decision making.
 * Social Capital theory and research (book) - https://www.taylorfrancis.com/books/e/9781351490542/chapters/10.4324%2F9781315129457-1
 * Social Capital in Virtual Learning Communities and Distributed Communities of Practice https://www.semanticscholar.org/paper/Social-Capital-in-Virtual-Learning-Communities-and-Daniel-Schwier/177cbd77e2d5a6918106ae9d3a72404bd5a5891e
 * The downside of social captial - https://vtechworks.lib.vt.edu/handle/10919/67453
+* measuring large scale social networks with high resolution - http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0095978
+* https://sproutsocial.com/insights/social-media-analytics-tools/
+* https://www.smartinsights.com/social-media-marketing/social-media-analytics/measure-social-media-impact/
+* http://www.razorsocial.com/social-media-analytics-tools/
+* https://blog.bufferapp.com/measure-social-media-engagement
+* https://www.socialmediaexaminer.com/how-to-measure-social-media-using-google-analytics-reports/
