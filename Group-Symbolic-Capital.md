@@ -84,3 +84,4 @@ programmatic and managerial-level decision making.
 * In good company: how social capital makes organizations work https://www.semanticscholar.org/paper/In-good-company%3A-how-social-capital-makes-work-Cohen-Prusak/f180d4f9e9d7606aed2dd161cc8388cb5a553fed
 * Social Capital theory and research (book) - https://www.taylorfrancis.com/books/e/9781351490542/chapters/10.4324%2F9781315129457-1
 * Social Capital in Virtual Learning Communities and Distributed Communities of Practice https://www.semanticscholar.org/paper/Social-Capital-in-Virtual-Learning-Communities-and-Daniel-Schwier/177cbd77e2d5a6918106ae9d3a72404bd5a5891e
+* The downside of social captial - https://vtechworks.lib.vt.edu/handle/10919/67453
