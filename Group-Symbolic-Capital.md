@@ -77,4 +77,8 @@ social and economic performance, and (more importantly) uses that data to inform
 programmatic and managerial-level decision making.
 * WHY SHOULD I SHARE? EXAMINING SOCIAL CAPITAL AND KNOWLEDGE CONTRIBUTION IN NETWORKS OF PRACTICE -
  https://pdfs.semanticscholar.org/3668/fd3eacef038872aa60124737a50d4968ff79.pdf
+* Social capital: prospects for a new concept - https://www.marshall.usc.edu/sites/default/files/padler/intellcont/SocialCapital(AMR)-1.pdf
+* Knowledge and Social Capital (Book) - https://www.sciencedirect.com/science/book/9780750672221
+* Social_Capital_Intellectual_Capital_and_the_Organizational_Advantage -
+ https://www.researchgate.net/profile/Janine_Nahapiet/publication/228314367_Social_Capital_Intellectual_Capital_and_the_Organizational_Advantage/links/59a3e167458515703116f670/Social-Capital-Intellectual-Capital-and-the-Organizational-Advantage.pdf
   
