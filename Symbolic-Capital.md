@@ -11,3 +11,4 @@
 ### Social Capital ROI
 
 * https://scholar.google.com/scholar?hl=en&as_sdt=0%2C38&q=social+capital+roi&btnG=
+* Building Influence Online - http://www.razorsocial.com/building-influence-online/
