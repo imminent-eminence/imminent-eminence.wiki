@@ -32,3 +32,4 @@ Can we use a Kinship modelling tool to generate structures of these communities?
  * Handbook of Collective Intelligence - https://books.google.com/books?id=iR3iCgAAQBAJ
  * Newcomers’ Barriers. . . Is That All? An Analysis of Mentors’ and Newcomers’ Barriers in OSS Projects - 
 https://link.springer.com/article/10.1007%2Fs10606-018-9310-8
+ * https://opendri.org/wp-content/uploads/2017/03/OpenDRI-and-GeoNode-a-Case-Study-on-Institutional-Investments-in-Open-Source.pdf
