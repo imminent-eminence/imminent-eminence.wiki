@@ -91,3 +91,7 @@ programmatic and managerial-level decision making.
 * http://www.razorsocial.com/social-media-analytics-tools/
 * https://blog.bufferapp.com/measure-social-media-engagement
 * https://www.socialmediaexaminer.com/how-to-measure-social-media-using-google-analytics-reports/
+
+## Open Source
+
+* https://opendri.org/wp-content/uploads/2017/03/OpenDRI-and-GeoNode-a-Case-Study-on-Institutional-Investments-in-Open-Source.pdf
