@@ -1,6 +1,8 @@
 ## Purpose
 
-To understand how eminence is attained in a community, we must understand the structure of the community itself. Some communities by their nature limit access to leadership, so eminence strategies will be different than communities that are egalitarian.
+To understand how prestige is attained in a community, we must understand the structure of the community itself. Some communities by their nature limit access to leadership, so eminence strategies will be different than communities that are egalitarian.
+
+Goal Artifact: A community "balance sheet" that shows the flow and distribution of social capital. Organizations looking to invest in a community need to understand where to allocate resources and what to negotiate at the foundation level. This will ensure a sustainable relationship with positive returns for both parties.
 
 ## Types of Communities
 
