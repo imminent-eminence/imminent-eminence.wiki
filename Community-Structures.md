@@ -18,6 +18,22 @@ Can we use a Kinship modelling tool to generate structures of these communities?
 
 ## Further Reading
 
+### Good Reads
+
+#### Anthropologist View on Social Network Analysis and Data Mining
+
+I am working on a better write up because I love this paper, but here's my initial reaction:
+
+I love love love Wolfe's top-down perspective on big data analysis. Anthropologists traditionally argue that the individual ethnography and experience is what's most valuable, not seeing the potential for larger data analysis methods. The individual experience is vital for sussing out counterexamples to assumptions, but far reaching, complex social structures can only be identified from the top down. To do so requires different techniques and more data.
+
+Wolfe does an excellent job of highlighting the incomplete modes of thought in most fields like Economics and Psychology. Both make assumptions that are hindered by cultural-centrism. He makes a case for cross-disciplined research that included anthropologists.
+
+ * Wolfe, Alvin W. "Anthropologist View on Social Network Analysis and Data Mining." http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.870.6802&rep=rep1&type=pdf
+
+### Meh Reads
+
+### Un Reads
+
  * Differentiating Organizational Boundaries - https://www.emeraldinsight.com/doi/abs/10.1108/S0733-558X(2009)0000026009
  * Contrasting Community Building in Sponsored and Community Founded Open Source Projects -
  https://ieeexplore.ieee.org/abstract/document/1385638/
