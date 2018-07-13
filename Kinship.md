@@ -24,3 +24,5 @@ How is a person born into a society? (What is the Genesis event?)
  * Ottenheimer, Martin & Feinburg, Richard. 2001. The Cultural Analysis of Kinship: The Legacy of David M. Schneider 
    * https://books.google.com/books/about/The_Cultural_Analysis_of_Kinship.html?id=S0BJI380v7cC
    * Establishes that kinship is not dependent on Biology therefore it is appropriate to consider it as a model for non-biologically generated social structures.
+ * Graph-based Kinship Recognition (might not be relevant but could be interesting) - https://lvdmaaten.github.io/publications/papers/ICPR_2014c.pdf
+
