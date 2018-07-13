@@ -26,4 +26,5 @@ How is a person born into a society? (What is the Genesis event?)
    * Establishes that kinship is not dependent on Biology therefore it is appropriate to consider it as a model for non-biologically generated social structures.
  * Graph-based Kinship Recognition (might not be relevant but could be interesting) - https://lvdmaaten.github.io/publications/papers/ICPR_2014c.pdf
  * How to make a kinship diagram - https://www.lucidchart.com/blog/make-a-kinship-diagram-online
+ * https://consanguinityandaffinity.wordpress.com/2013/06/08/how-to-draw-kinship-diagrams/
 
